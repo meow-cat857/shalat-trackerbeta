@@ -1,0 +1,25 @@
+# Node dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing & Builds
+coverage/
+build/
+dist/
+
+# Environment & Secret Keys
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS System Files
+.DS_Store
+Thumbs.db
